@@ -12,6 +12,8 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 |---|---|---|---|
 | 1 | Unit 3 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 | 2 | Networking quiz (15 q) | 15/15 (100%) | All confirmed correct by user |
+| 3 | Unit 1 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
+| 4 | Unit 2 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 
 ## Attempt 1 — Unit 3 quiz: data link layer, CSMA/CD, CRC, ARQ (5 q)
 
@@ -42,3 +44,23 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 | 13 | Fiber optic cables immune to electromagnetic interference (T/F) | TRUE | CONFIRMED CORRECT |
 | 14 | Example of a WAN technology | 4G LTE | CONFIRMED CORRECT |
 | 15 | What CRC is primarily used for | Error detection | CONFIRMED CORRECT |
+
+## Attempt 3 — Unit 1 quiz: TCP/IP, OSI, analog signals, routers, VoIP (5 q)
+
+| # | Question (topic) | Answer given | Result |
+|---|---|---|---|
+| 1 | TCP/IP layer handling physical addressing and access to the network medium | Network Access Layer | CONFIRMED CORRECT |
+| 2 | Characteristic of analog signals | They can have an infinite number of values within a range | CONFIRMED CORRECT |
+| 3 | Primary function of a router | To connect multiple networks together | CONFIRMED CORRECT |
+| 4 | OSI layer that establishes, maintains, and terminates connections between systems | Session Layer | CONFIRMED CORRECT |
+| 5 | Protocol for real-time communication and collaboration over the Internet | VoIP | CONFIRMED CORRECT |
+
+## Attempt 4 — Unit 2 quiz: attenuation, amplification, statistical multiplexing, media security (5 q)
+
+| # | Question (topic) | Answer given | Result |
+|---|---|---|---|
+| 1 | Signal amplification is essential for | Minimizing signal attenuation | CONFIRMED CORRECT |
+| 2 | Why the physical layer must handle signal attenuation | To ensure reliable data transmission over long distances | CONFIRMED CORRECT |
+| 3 | Statistical multiplexing dynamically allocates bandwidth based on demand (T/F) | TRUE | CONFIRMED CORRECT |
+| 4 | Factor when selecting transmission media in a high-security environment | Susceptibility to eavesdropping | CONFIRMED CORRECT |
+| 5 | OSI layer converting data packets into electrical signals for transmission | Physical Layer | CONFIRMED CORRECT |
