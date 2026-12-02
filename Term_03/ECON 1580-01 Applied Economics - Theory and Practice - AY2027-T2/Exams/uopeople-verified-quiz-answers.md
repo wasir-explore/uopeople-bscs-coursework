@@ -13,6 +13,7 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 | 1 | Unit 1 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 | 2 | Unit 2 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 | 3 | Unit 3 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
+| 4 | Units 1-3 cumulative quiz (15 q) | 15/15 (100%) | All confirmed correct by user |
 
 ## Attempt 1 — Unit 1 quiz: public/private sectors, global integration, circular flow, PPP (5 q)
 
@@ -43,3 +44,25 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 | 3 | Effect of public transport reducing congestion/pollution on social rate of return | It increases because the benefits extend beyond just the paying passengers | CONFIRMED CORRECT |
 | 4 | Free-rider problem is most associated with | Public goods | CONFIRMED CORRECT |
 | 5 | Best description of a Pigouvian tax | A tax designed to correct market failures by accounting for external costs | CONFIRMED CORRECT |
+
+## Attempt 4 — Units 1-3 cumulative quiz: antitrust, economic systems, public goods, intervention (15 q)
+
+| # | Question (topic) | Answer given | Result |
+|---|---|---|---|
+| 1 | How antitrust policies affect innovation | They promote innovation by fostering competition | CONFIRMED CORRECT |
+| 2 | System where prices are determined solely by supply and demand | Market | CONFIRMED CORRECT |
+| 3 | Policy to prevent beach overcrowding without reducing low-income access | Limit daily visitor numbers using a reservation system | CONFIRMED CORRECT |
+| 4 | Open-sourcing an AI model emphasizes what economic characteristic | Non rivalrous sharing | CONFIRMED CORRECT |
+| 5 | Modern example of a market economy | United States | CONFIRMED CORRECT |
+| 6 | New form of public good in the digital economy | Open-source software | CONFIRMED CORRECT |
+| 7 | Common goal of regulatory review during M&A | Preventing reduction in competition | CONFIRMED CORRECT |
+| 8 | Why mergers are reviewed under antitrust laws | To prevent excessive market power | CONFIRMED CORRECT |
+| 9 | Primary objective of competition laws | To create a level playing field for all market participants | CONFIRMED CORRECT |
+| 10 | How competition laws support small/new businesses | By reducing market entry barriers | CONFIRMED CORRECT |
+| 11 | Downside of excessive government intervention | It may lead to inefficiencies and unintended market distortions | CONFIRMED CORRECT |
+| 12 | Unintended negative effect of EV production subsidies | A rise in electricity demand, potentially increasing reliance on fossil fuels | CONFIRMED CORRECT |
+| 13 | How mixed economies reduce risk of market failure | Government intervention | CONFIRMED CORRECT |
+| 14 | Why market allocation is illegal | Restricts competition by dividing markets among competitors | CONFIRMED CORRECT |
+| 15 | Microsoft antitrust case accusation | Creating a monopoly in operating systems | CONFIRMED CORRECT |
+
+Note: Q12 had a plausible alternative (decrease in public transportation use leading to more congestion); the key accepted the electricity/fossil-fuel option.
