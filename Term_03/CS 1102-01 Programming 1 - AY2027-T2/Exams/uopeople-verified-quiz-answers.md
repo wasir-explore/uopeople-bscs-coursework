@@ -13,6 +13,7 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 | 1 | Unit 1 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 | 2 | Unit 2 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 | 3 | Unit 3 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
+| 4 | Mixed quiz: JDK/bytecode, control flow, exceptions (15 q) | 15/15 (100%) | All confirmed correct by user |
 
 ## Attempt 1 — Unit 1 quiz: errors and main method (5 q)
 
@@ -44,7 +45,29 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 | 4 | An int[][] array in Java is actually an array of what type | int[] (one-dimensional int arrays) | CONFIRMED CORRECT |
 | 5 | Default value of elements in a new object array (e.g. String[]) | null | CONFIRMED CORRECT |
 
+## Attempt 4 — Mixed quiz: JDK/bytecode, control flow, exceptions (15 q)
+
+| # | Question (topic) | Answer given | Result |
+|---|---|---|---|
+| 1 | The JDK contains both the compiler and the runtime environment (T/F) | True | CONFIRMED CORRECT |
+| 2 | Correct order of Java execution flow | Source Code → Compiler → Bytecode → JVM | CONFIRMED CORRECT |
+| 3 | "Write once, run anywhere" is due to Java's ___ | Bytecode and JVM | CONFIRMED CORRECT |
+| 4 | True statement about bytecode | It is an intermediate representation of Java code | CONFIRMED CORRECT |
+| 5 | Running a Java file without compiling it first | It will cause a "Class not found" or compilation error | CONFIRMED CORRECT |
+| 6 | The if statement executes a block only when a condition is true (T/F) | True | CONFIRMED CORRECT |
+| 7 | Output of `for(int i = 0; i < 3; i++){ if(i == 1) break; } System.out.print(i);` | Compilation error | CONFIRMED CORRECT |
+| 8 | The continue statement skips the current iteration (T/F) | True | CONFIRMED CORRECT |
+| 9 | Statement that selects one of many code blocks by expression value | switch | CONFIRMED CORRECT |
+| 10 | A method that returns a value does not need to specify its return type (T/F) | False | CONFIRMED CORRECT |
+| 11 | In try-catch-finally, the ___ block runs regardless of exception | finally | CONFIRMED CORRECT |
+| 12 | Correct order of blocks in exception handling | try, catch, finally | CONFIRMED CORRECT |
+| 13 | A single try block can be followed by multiple catch blocks (T/F) | True | CONFIRMED CORRECT |
+| 14 | An uncaught exception terminates the program abnormally (T/F) | True | CONFIRMED CORRECT |
+| 15 | Keyword used to manually throw an exception | throw | CONFIRMED CORRECT |
+
 ## Notes
 
 - The key treats an uninitialized local variable as a "syntax error" (it is a compile-time error), not a runtime or logical error.
 - A missing main method is answered as the "Main method not found" error, not "runtime error".
+- A `for` loop variable declared in the header is out of scope after the loop, so printing it afterwards is a compilation error (confirmed in both Unit 2 Q3 and Attempt 4 Q7).
+- Running a `.java` file without compiling is answered as the "Class not found" or compilation error option.
