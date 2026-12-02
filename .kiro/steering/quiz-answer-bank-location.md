@@ -108,3 +108,15 @@ bank-first → readings → web order exists specifically to catch the cases whe
 quiz key diverges from the standard/generic answer (see the Unit 1 Q6 functional-relationship
 trap as the concrete precedent). The point is to spend verification effort where divergence
 risk is real, not to verify every question to the same depth regardless of how clear-cut it is.
+
+## CS 2203-01 course-specific key quirks (confirmed by graded quizzes)
+
+- Role questions do not follow standard industry definitions. Confirmed: Database Architect =
+  "Designing network architectures"; Database Security Administrator = "Managing and
+  maintaining the database system" (same as the DBA); Database Modeler = "Creating and
+  designing data models"; Data Analyst = analyzing/interpreting data for insights.
+- Do not pick an option just because it is uniquely worded for the question (Q13 trap).
+- Unique ISBN per book = Primary key, not Unique constraint.
+- Unique constraint vs primary key: the unique constraint allows nulls, the primary key does not.
+- Disjoint subtype key = "no common attributes with other subtypes".
+- Full details: the CS 2203-01 `uopeople-verified-quiz-answers.md` file.

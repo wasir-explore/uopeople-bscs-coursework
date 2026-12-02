@@ -56,3 +56,31 @@ Source: user confirmed all five correct. Chapter 6 PDF confirms atomic = single,
 | 3 | Candidate key | A key that can uniquely identify a tuple in a relation | CONFIRMED CORRECT |
 | 4 | Primary goal of normalization | Decrease redundancy | CONFIRMED CORRECT |
 | 5 | Data redundancy can lead to ___ | inefficient use of storage and increased storage requirements. | CONFIRMED CORRECT |
+
+## 15-Question Quiz, Attempt A (14/15 confirmed)
+
+Sources: Chapter 2 PDF for ER/key concepts; role questions were reasoned from the bank. Q13 was the one miss.
+
+| Q | Question (short) | Answer | Status |
+|---|---|---|---|
+| 1 | Purpose of total participation constraint | Indicating that every entity in the superclass must participate in the subtype | CONFIRMED CORRECT |
+| 2 | Unique constraint vs primary key | A unique constraint allows null values, while a primary key does not. | CONFIRMED CORRECT |
+| 3 | Composite key vs single-column primary key | A composite key is formed by combining multiple columns to uniquely identify a record, whereas a single-column primary key uses only one column for identification. | CONFIRMED CORRECT |
+| 4 | Significance of a superkey | Providing a unique identifier for an entity | CONFIRMED CORRECT |
+| 5 | Primary role of indexing in physical model | Enhancing data retrieval speed | CONFIRMED CORRECT |
+| 6 | Well-designed schema with minimal redundancy | Simplified data retrieval | CONFIRMED CORRECT |
+| 7 | Candidate key vs superkey | Minimum vs. maximum number of attributes. | CONFIRMED CORRECT |
+| 8 | Disjoint subtype | A subtype that has no common attributes with other subtypes | CONFIRMED CORRECT |
+| 9 | Role of a Database Modeler | Creating and designing data models for database systems | CONFIRMED CORRECT |
+| 10 | Problem from redundancy when updating | Update anomalies and inconsistencies | CONFIRMED CORRECT |
+| 11 | Physical model data integrity | Database constraint | CONFIRMED CORRECT |
+| 12 | Role of a Data Analyst | By analyzing and interpreting data to provide insights and recommendations | CONFIRMED CORRECT |
+| 13 | Role of a Database Security Administrator | Managing and maintaining the database system | **CONFIRMED CORRECT** (my earlier pick "Designing network architectures with a focus on security" was CONFIRMED WRONG, 0/1) |
+| 14 | Purpose of a ternary relationship | Linking three entities in a complex way | CONFIRMED CORRECT |
+| 15 | Benefit of a database connection pool | Connection pools manage and optimize database connections, improving application performance. | CONFIRMED CORRECT |
+
+Trap notes:
+- Q13: Database Security Administrator = "Managing and maintaining the database system". The tailored-looking option ("network architectures with a focus on security") is a distractor. Do not assume the odd custom-worded option is the key.
+- Q3 (Unit 1 Attempt A) still stands: Database Architect = "Designing network architectures". Role questions in this course do not follow standard industry definitions, so check this bank before reasoning from general knowledge.
+- Q8: disjoint subtype = "no common attributes with other subtypes" is the accepted key, even though the textbook meaning is "no entity belongs to more than one subtype".
+- Q1: total participation key = "every entity in the superclass must participate in the subtype".
