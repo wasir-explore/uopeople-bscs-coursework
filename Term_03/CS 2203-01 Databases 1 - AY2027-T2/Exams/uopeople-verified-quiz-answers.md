@@ -84,3 +84,15 @@ Trap notes:
 - Q3 (Unit 1 Attempt A) still stands: Database Architect = "Designing network architectures". Role questions in this course do not follow standard industry definitions, so check this bank before reasoning from general knowledge.
 - Q8: disjoint subtype = "no common attributes with other subtypes" is the accepted key, even though the textbook meaning is "no entity belongs to more than one subtype".
 - Q1: total participation key = "every entity in the superclass must participate in the subtype".
+
+## Unit 4 Quiz, Attempt A (5/5 confirmed)
+
+Source: answers were reasoned from standard SQL definitions (not checked against the Unit 4 readings); user confirmed all five correct.
+
+| Q | Question (short) | Answer | Status |
+|---|---|---|---|
+| 1 | Purpose of the SQL SELECT WHERE clause | To filter the rows to be retrieved based on a condition | CONFIRMED CORRECT |
+| 2 | Statement used to insert new records | INSERT | CONFIRMED CORRECT |
+| 3 | Data type for storing a single character | CHAR | CONFIRMED CORRECT |
+| 4 | Statement used to modify existing records | UPDATE | CONFIRMED CORRECT |
+| 5 | Statement type that defines database structure (create/alter tables) | DDL | CONFIRMED CORRECT |

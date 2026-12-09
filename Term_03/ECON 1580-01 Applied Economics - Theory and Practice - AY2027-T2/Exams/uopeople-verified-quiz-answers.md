@@ -14,6 +14,7 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 | 2 | Unit 2 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 | 3 | Unit 3 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 | 4 | Units 1-3 cumulative quiz (15 q) | 15/15 (100%) | All confirmed correct by user |
+| 5 | Unit 4 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 
 ## Attempt 1 — Unit 1 quiz: public/private sectors, global integration, circular flow, PPP (5 q)
 
@@ -66,3 +67,15 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 | 15 | Microsoft antitrust case accusation | Creating a monopoly in operating systems | CONFIRMED CORRECT |
 
 Note: Q12 had a plausible alternative (decrease in public transportation use leading to more congestion); the key accepted the electricity/fossil-fuel option.
+
+## Attempt 5 — Unit 4 quiz: biodiversity, circular economy, resilience, sustainability, restoration (5 q)
+
+Source: answers were reasoned from general sustainability/economics knowledge (not checked against the Unit 4 readings); user confirmed all five correct.
+
+| # | Question (topic) | Answer given | Result |
+|---|---|---|---|
+| 1 | Most effective strategy for conserving biodiversity | Establishing protected areas and wildlife reserves | CONFIRMED CORRECT |
+| 2 | Primary goal of a circular economy model in business | To design products for durability, reuse, and recyclability | CONFIRMED CORRECT |
+| 3 | Ability of an economic system to absorb disturbances and keep its function and structure | Economic Resilience | CONFIRMED CORRECT |
+| 4 | Significant advantage of adopting sustainability models in business | Enhanced brand reputation and customer loyalty | CONFIRMED CORRECT |
+| 5 | Main goal of ecological restoration | To help degraded ecosystems recover their health and function | CONFIRMED CORRECT |

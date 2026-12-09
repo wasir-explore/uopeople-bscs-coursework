@@ -14,6 +14,7 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 | 2 | Unit 2 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 | 3 | Unit 3 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 | 4 | Mixed quiz: JDK/bytecode, control flow, exceptions (15 q) | 15/15 (100%) | All confirmed correct by user |
+| 5 | Unit 4 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 
 ## Attempt 1 — Unit 1 quiz: errors and main method (5 q)
 
@@ -64,6 +65,16 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 | 13 | A single try block can be followed by multiple catch blocks (T/F) | True | CONFIRMED CORRECT |
 | 14 | An uncaught exception terminates the program abnormally (T/F) | True | CONFIRMED CORRECT |
 | 15 | Keyword used to manually throw an exception | throw | CONFIRMED CORRECT |
+
+## Attempt 5 — Unit 4 quiz: instance methods, object lifecycle, garbage collection (5 q)
+
+| # | Question (topic) | Answer given | Result |
+|---|---|---|---|
+| 1 | True statement about instance methods | Can access instance variables | CONFIRMED CORRECT |
+| 2 | How one object invokes a method of another object | By using object reference | CONFIRMED CORRECT |
+| 3 | Which describes the object lifecycle | Object creation, usage, and garbage collection | CONFIRMED CORRECT |
+| 4 | How an object can be made unreachable | Assign null to its reference | CONFIRMED CORRECT |
+| 5 | What indicates an object is eligible for garbage collection | Object reference set to null | CONFIRMED CORRECT |
 
 ## Notes
 

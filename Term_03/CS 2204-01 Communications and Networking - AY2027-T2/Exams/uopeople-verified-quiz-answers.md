@@ -14,6 +14,7 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 | 2 | Networking quiz (15 q) | 15/15 (100%) | All confirmed correct by user |
 | 3 | Unit 1 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 | 4 | Unit 2 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
+| 5 | Unit 4 quiz (5 q) | 5/5 (100%) | All confirmed correct by user |
 
 ## Attempt 1 — Unit 3 quiz: data link layer, CSMA/CD, CRC, ARQ (5 q)
 
@@ -64,3 +65,17 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 | 3 | Statistical multiplexing dynamically allocates bandwidth based on demand (T/F) | TRUE | CONFIRMED CORRECT |
 | 4 | Factor when selecting transmission media in a high-security environment | Susceptibility to eavesdropping | CONFIRMED CORRECT |
 | 5 | OSI layer converting data packets into electrical signals for transmission | Physical Layer | CONFIRMED CORRECT |
+
+## Attempt 5 — Unit 4 quiz: routing, TCP congestion control, IPv6, BGP (5 q)
+
+Source: answers were reasoned from standard TCP/IP and routing definitions (not checked against the Unit 4 readings); user confirmed all five correct.
+
+| # | Question (topic) | Answer given | Result |
+|---|---|---|---|
+| 1 | Dynamic routing protocols (vs static routes) | Discover network paths and update routing tables automatically | CONFIRMED CORRECT |
+| 2 | Event that triggers an increase in the TCP congestion window | Receiving positive acknowledgments (ACKs) | CONFIRMED CORRECT |
+| 3 | Purpose of TCP fast retransmit | To quickly recover from packet loss events detected through timeouts or duplicate acknowledgements (ACKs) | CONFIRMED CORRECT |
+| 4 | Disadvantage of IPv6 compared to IPv4 | It requires updates to network hardware and software to be fully functional | CONFIRMED CORRECT |
+| 5 | What BGP is primarily used for | Routing between different autonomous systems (AS) on the Internet | CONFIRMED CORRECT |
+
+Trap note (Q3): strictly, fast retransmit is triggered by duplicate ACKs (usually three), not by timeouts, but the key uses the option that mentions both.
