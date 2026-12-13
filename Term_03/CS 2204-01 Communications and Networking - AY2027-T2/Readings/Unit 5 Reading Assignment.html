@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<title>Video Lecture</title>
+	<script type="module" src="/shared/HTML-Template-Library/HTML-Templates-V5/template-2025_pages/../../../D2L/Courseware_HTML_Templates/V5/latest/_assets/js/global.min.js"></script>
+	<script src="/shared/HTML-Template-Library/HTML-Templates-V5/template-2025_pages/../../../D2L/Courseware_HTML_Templates/V5/latest/_assets/js/uofpeople.js"></script>
+	<script defer="" src="https://templates.lcs.brightspace.com/lib/assets/js/scripts.min.js"></script>
+	<link rel="stylesheet" href="/shared/HTML-Template-Library/HTML-Templates-V5/template-2025_pages/../../../D2L/Courseware_HTML_Templates/V5/latest/_assets/css/global.min.css">
+	<link rel="stylesheet" href="/shared/HTML-Template-Library/HTML-Templates-V5/template-2025_pages/../../../D2L/Courseware_HTML_Templates/V5/latest/_assets/css/uofpeople.min.css">
+	<link rel="stylesheet" href="/shared/HTML-Template-Library/HTML-Templates-V5/template-2025_pages/../css/custom.css">
+	<link rel="stylesheet" href="/d2l/le/contentstyler/6606/files/View">
+</head><body><div class="courseware-container-fluid courseware-themes">
+<div class="courseware-headers-hero courseware-headers-intersect courseware-headers-no-text courseware-helper-bg-img-wrapper mceEditable">
+<p><img src="/shared/HTML-Template-Library/HTML-Templates-V5/template-2025_pages/../img/UoPpurple.jpg" alt="" title="" data-d2l-editor-default-img-style="true" style="max-width: 100%;"></p>
+</div>
+<div class="courseware-layouts-content-wrapper">
+<h1>Unit 5 Reading Assignment</h1>
+<p>As you go through the readings and watch the videos, consider the following:</p>
+<ol>
+<ol>
+<li>How does the reliability requirement of an application influence the choice between TCP and UDP as the transport protocol?</li>
+<li>Explain the function of the TCP sliding window in managing flow control and ensuring efficient data transmission. How does it contribute to stable data transfer over the Internet?</li>
+<li>How does Remote Procedure Call (RPC) facilitate communication between distributed systems, and what are the key components involved in its implementation?</li>
+<li>How does TCP congestion control algorithm dynamically adjust the sending rate of data packets based on network conditions, and why is it essential for preventing network congestion and ensuring fair resource allocation?</li>
+</ol>
+</ol>
+<h2>Read</h2>
+<ol>
+<ol>
+<li>Dordal, P.L. (2023). <em>Introduction to Computer Networks - Second Edition (2nd ed.).</em> <a href="http://intronetworks.cs.luc.edu/current2/html/index.html" target="_blank" rel="noopener">http://intronetworks.cs.luc.edu/current2/html/index.html.</a> Licensed under CC 3.0
+<ul>
+<li>View the online book.</li>
+<li>Read Chapter 16 – <a href="http://intronetworks.cs.luc.edu/current2/html/udp.html" target="_blank" rel="noopener">UDP Transport</a>
+<ul>
+<li>Section 16.1 – <a href="http://intronetworks.cs.luc.edu/current2/html/udp.html#user-datagram-protocol-udp" target="_blank" rel="noopener">User Datagram Protocol – UDP</a></li>
+<li>Section 16.3 – <a href="http://intronetworks.cs.luc.edu/current2/html/udp.html#fundamental-transport-issues" target="_blank" rel="noopener">Fundamental Transport Issues</a></li>
+<li>Section 16.5 – <a href="http://intronetworks.cs.luc.edu/current2/html/udp.html#remote-procedure-call-rpc" target="_blank" rel="noopener">Remote Procedure Call (RPC)</a></li>
+</ul>
+<p>This chapter discusses about UDP Transport, covering:</p>
+<ul>
+<li>UDP is a connectionless transport protocol that offers minimal overhead and fast transmission, suitable for applications like real-time streaming and online gaming where speed is prioritized over reliability.</li>
+<li>Fundamental Transport Issues covers key concerns in transport layer protocols such as reliability, flow control, congestion management, and error handling, essential for ensuring efficient and stable data transfer across networks.</li>
+<li>RPC facilitates communication between distributed systems by allowing one program to execute procedures on another system over a network, abstracting the complexities of network communication and enabling seamless interaction between remote processes.</li>
+</ul>
+</li>
+<li>Read Chapter 17 – <a href="http://intronetworks.cs.luc.edu/current2/html/tcpA.html" target="_blank" rel="noopener">TCP Transport Basics</a>
+<ul>
+<li>Section 17.2 – <a href="http://intronetworks.cs.luc.edu/current2/html/tcpA.html#tcp-header" target="_blank" rel="noopener">TCP Header</a></li>
+<li>Section 17.3 – <a href="http://intronetworks.cs.luc.edu/current2/html/tcpA.html#tcp-connection-establishment" target="_blank" rel="noopener">TCP Connection Establishment</a></li>
+<li>Section 17.8 – <a href="http://intronetworks.cs.luc.edu/current2/html/tcpA.html#tcp-state-diagram" target="_blank" rel="noopener">TCP state diagram</a></li>
+</ul>
+<p>Following the UDP Transport, in this chapter, you will delve into TCP Transport Basics. The discussion includes:</p>
+<ul>
+<li>The TCP header is a key component of TCP packets, containing essential information such as source and destination ports, sequence numbers, acknowledgment numbers, and control flags, crucial for reliable and ordered data transmission.</li>
+<li>TCP connection establishment involves a three-way handshake process where the client and server exchange synchronization (SYN) and acknowledgment (ACK) packets to establish a reliable bidirectional communication channel before data transmission begins.</li>
+<li>The TCP state diagram illustrates the various states a TCP connection transitions through during its lifecycle, including states like CLOSED, LISTEN, SYN_SENT, SYN_RECEIVED, ESTABLISHED, FIN_WAIT_1, FIN_WAIT_2, CLOSE_WAIT, LAST_ACK, and TIME_WAIT, providing a visual representation of the protocol's connection management process.</li>
+</ul>
+</li>
+<li>Read Chapter 18 – <a href="http://intronetworks.cs.luc.edu/current2/html/tcpB.html" target="_blank" rel="noopener">TCP Issues and Alternatives</a>
+<ul>
+<li>Section 18.3 – <a href="http://intronetworks.cs.luc.edu/current2/html/tcpB.html#the-three-way-handshake-revisited" target="_blank" rel="noopener">The Three-Way Handshake Revisited</a></li>
+<li>Section 18.7 – <a href="http://intronetworks.cs.luc.edu/current2/html/tcpB.html#tcp-sliding-windows" target="_blank" rel="noopener">TCP Sliding Windows</a></li>
+<li>Section 18.10 – <a href="http://intronetworks.cs.luc.edu/current2/html/tcpB.html#tcp-flow-control" target="_blank" rel="noopener">TCP Flow Control</a></li>
+<li>Section 18.14 – <a href="http://intronetworks.cs.luc.edu/current2/html/tcpB.html#tcp-timers" target="_blank" rel="noopener">TCP Timers</a></li>
+</ul>
+</li>
+</ul>
+<p>This chapter discusses concerns regarding TCP reliability, technical aspects of TCP efficiency, and alternative options to TCP. It covers:</p>
+<ul>
+<ul>
+<li>The Three-Way Handshake Revisited process involves SYN, SYN-ACK, and ACK packets exchanged between client and server to establish a TCP connection, ensuring synchronization of sequence numbers and acknowledgment of connection requests.</li>
+<li>TCP sliding windows regulate the flow of data by dynamically adjusting the window size, allowing for efficient transmission and acknowledging received segments, contributing to reliable and congestion-aware data transfer.</li>
+<li>TCP flow control mechanisms manage the rate of data transmission between sender and receiver, preventing data overflow by adjusting the window size based on receiver's buffer capacity, ensuring smooth and efficient communication.</li>
+<li>TCP timers manage various aspects of connection establishment, maintenance, and termination, including retransmission timers for lost packets, keep-alive timers for detecting idle connections, and persist timers for handling zero-window scenarios, enhancing protocol reliability and responsiveness.</li>
+</ul>
+<li>Read Chapter 19 – <a href="http://intronetworks.cs.luc.edu/current2/html/reno.html" target="_blank" rel="noopener">TCP Reno and Congestion Management</a>
+<ul>
+<li>Section 19.1 – <a href="http://intronetworks.cs.luc.edu/current2/html/reno.html#:~:text=19.1%C2%A0%C2%A0%C2%A0Basics%20of%20TCP%20Congestion%20Management%C2%B6" target="_blank" rel="noopener">Basics of TCP Congestion Management</a></li>
+<li>Section 19.2 – <a href="http://intronetworks.cs.luc.edu/current2/html/reno.html#slow-start" target="_blank" rel="noopener">Slow Start</a></li>
+<li>Section 19.6 – <a href="http://intronetworks.cs.luc.edu/current2/html/reno.html#selective-acknowledgments-sack" target="_blank" rel="noopener">Selective Acknowledgments (SACK)</a></li>
+<li>Section 19.8 – <a href="http://intronetworks.cs.luc.edu/current2/html/reno.html#single-packet-losses" target="_blank" rel="noopener">Single Packet Losses</a></li>
+<li>Section 19.9 – <a href="http://intronetworks.cs.luc.edu/current2/html/reno.html#tcp-assumptions-and-scalability" target="_blank" rel="noopener">TCP Assumptions and Scalability</a></li>
+<li>Section 19.10 – <a href="http://intronetworks.cs.luc.edu/current2/html/reno.html#tcp-parameters" target="_blank" rel="noopener">TCP Parameters</a></li>
+</ul>
+</li>
+</ul>
+<p>This chapter explores how TCP handles congestion, aiming to improve its own throughput while potentially reducing throughput for other connections. You need to focus on:</p>
+<ul>
+<ul>
+<li>TCP congestion management involves algorithms like AIMD to regulate data transmission rates based on network conditions, ensuring network stability and fairness.</li>
+<li>Slow start is a TCP congestion control mechanism that gradually increases the transmission rate exponentially until it reaches a threshold, optimizing network utilization while avoiding congestion.</li>
+<li>SACK enhances TCP performance by allowing receivers to acknowledge non-contiguous data segments, enabling more efficient recovery from packet loss and reducing retransmission overhead.</li>
+<li>Single Packet Losses involves TCP's assumption of network congestion in the event of packet loss triggers congestion control mechanisms like congestion avoidance and fast retransmit, ensuring reliable data delivery even in the presence of occasional packet loss.</li>
+<li>TCP Assumptions and Scalability involves TCP assumes packet loss indicates network congestion and adjusts transmission rates accordingly, which may affect scalability in high-speed or large-scale networks, necessitating optimizations like Explicit Congestion Notification (ECN) and window scaling.</li>
+<li>TCP parameters such as Maximum Segment Size (MSS), Window Size, and Retransmission Timeout (RTO) govern protocol behavior and performance, allowing fine-tuning for specific network conditions and applications.</li>
+</ul>
+</ul>
+</li>
+</ol>
+</ol>
+<h2>Watch</h2>
+<ol>
+<li>JimKurose. (2022, January 15). <em>3.6 Principles of congestion control </em>[Video]. YouTube.
+<ul>
+<li>This video explains about the Principles of Congestion Control, three scenarios of its causes and costs, approaches towards congestion control etc.</li>
+</ul>
+</li>
+</ol>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Fm92xvIp6JY?si=CNdhS_2vTPBy7tJC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></div>
+</div>
+<p>
+<script src="/shared/HTML-Template-Library/HTML-Templates-V5/template-2025_pages/../../../Brightspace_HTML_Template/_assets/thirdpartylib/bootstrap-4.3.1/js/bootstrap.min.js">
+		</script>
+<script src="/shared/HTML-Template-Library/HTML-Templates-V5/template-2025_pages/../../../Brightspace_HTML_Template/_assets/thirdpartylib/popper-js/popper.min.js"></script>
+<script src="/shared/HTML-Template-Library/HTML-Templates-V5/template-2025_pages/../../../Brightspace_HTML_Template/_assets/thirdpartylib/jquery/jquery-3.3.1.slim.min.js">
+		</script>
+</p>
+<!--Template JavaScript-->
+<p>
+<script src="/shared/HTML-Template-Library/HTML-Templates-V5/template-2025_pages/../../../Brightspace_HTML_Template/_assets/js/scripts.min.js"></script>
+</p>
+<footer class="mceNonEditable"><!-- To add static year, add data-year attribute with the year in quotes. Ex. data-year="2023" --><!-- By default, will dynamically append current year -->
+<p><img src="/shared/HTML-Template-Library/HTML-Templates-V5/template-2025_pages/../img/LogoMinimal_Purple.png" alt="logo"></p>
+</footer></body></html>
