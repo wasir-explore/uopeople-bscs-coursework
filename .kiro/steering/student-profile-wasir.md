@@ -16,7 +16,7 @@ directory.
 - **Term 1 start date:** June 18
 - **Term structure:** Every term consists of 9 units; each unit is 1 week long.
 - **Current progress:** Term 1 and Term 2 are COMPLETE with final grades posted (see
-  tables below). Term 3 (AY2027-T2) is in progress — currently at Unit 1.
+  tables below). Term 3 (AY2027-T2) is in progress — currently at Unit 5.
 
 ## Term 1 Courses (AY2026-T5) — COMPLETED, grades posted
 
@@ -32,7 +32,7 @@ directory.
 | English Composition 2 | ENGL 1102-01 | Aparna Rajith (aparna.rajith@uopeople.edu) | 100 / A+ |
 | Programming Fundamentals | CS 1101-01 | Hussam Al Khouja (hussam.alkhouja@uopeople.edu) | 100 / A+ |
 
-## Term 3 Courses (AY2027-T2) — IN PROGRESS (Unit 1)
+## Term 3 Courses (AY2027-T2) — IN PROGRESS (Unit 5)
 
 | Course | Course Code | Instructor |
 |---|---|---|

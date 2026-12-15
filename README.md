@@ -54,7 +54,7 @@ Term_01/
 
 ## Term 3 Courses (AY2027-T2) — IN PROGRESS
 
-**Term 3 is underway; Unit 1 is currently running.**
+**Term 3 is underway; Unit 5 is currently running.**
 
 | Course | Instructor |
 |---|---|

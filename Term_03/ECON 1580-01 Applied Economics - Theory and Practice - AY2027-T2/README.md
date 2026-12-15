@@ -4,7 +4,7 @@
 - **Instructor:** Divya Rana (divya.rana@uopeople.edu)
 - **Term:** Term 3, AY2027-T2
 - **Duration:** 9 units, 1 week per unit
-- **Current progress:** Unit 1
+- **Current progress:** Unit 5
 
 ## About this course
 
