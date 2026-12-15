@@ -82,3 +82,9 @@ Answers below are **confirmed by graded attempts** unless marked otherwise.
 - A missing main method is answered as the "Main method not found" error, not "runtime error".
 - A `for` loop variable declared in the header is out of scope after the loop, so printing it afterwards is a compilation error (confirmed in both Unit 2 Q3 and Attempt 4 Q7).
 - Running a `.java` file without compiling is answered as the "Class not found" or compilation error option.
+
+## Gradebook cross-check (2026-12-15)
+
+The gradebook lists two graded quizzes: Unit 3 and Unit 6. The Graded Quiz Unit 3 score is
+100 / 100 (5 / 5), which matches the Unit 3 quiz recorded above (5/5). The other quizzes in this bank (Units 1, 2 and 4 and the mixed quizzes) do not
+appear as graded items in the gradebook.

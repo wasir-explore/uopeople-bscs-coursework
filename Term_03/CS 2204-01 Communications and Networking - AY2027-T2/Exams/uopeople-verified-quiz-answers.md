@@ -79,3 +79,9 @@ Source: answers were reasoned from standard TCP/IP and routing definitions (not 
 | 5 | What BGP is primarily used for | Routing between different autonomous systems (AS) on the Internet | CONFIRMED CORRECT |
 
 Trap note (Q3): strictly, fast retransmit is triggered by duplicate ACKs (usually three), not by timeouts, but the key uses the option that mentions both.
+
+## Gradebook cross-check (2026-12-15)
+
+The gradebook lists two graded quizzes: Unit 3 and Unit 6. The Graded Quiz Unit 3 score is
+100 / 100 (5 / 5), which matches the Unit 3 quiz recorded above (5/5). The other quizzes in this bank (Units 1, 2 and 4 and the mixed quizzes) do not
+appear as graded items in the gradebook.

@@ -59,6 +59,15 @@ Source: user confirmed all five correct. Chapter 6 PDF confirms atomic = single,
 
 ## 15-Question Quiz, Attempt A (14/15 confirmed)
 
+> **Gradebook conflict (2026-12-15).** The gradebook shows Graded Quiz Unit 3 = 86.67 / 100,
+> which is 13 / 15. This section records 14 / 15, with Q13 as the only known miss. If this is
+> the graded attempt, a second answer was marked wrong, and one row below that says CONFIRMED
+> CORRECT may be wrong. If the graded attempt was a different 15-question attempt, it is not
+> recorded in this bank. Treat the graded score
+> as ground truth. Open "View Quiz Attempts" in the portal, find the second miss, and correct
+> this table. Until then, re-check any question from this table against the readings before
+> reusing its answer.
+
 Sources: Chapter 2 PDF for ER/key concepts; role questions were reasoned from the bank. Q13 was the one miss.
 
 | Q | Question (short) | Answer | Status |
@@ -96,3 +105,9 @@ Source: answers were reasoned from standard SQL definitions (not checked against
 | 3 | Data type for storing a single character | CHAR | CONFIRMED CORRECT |
 | 4 | Statement used to modify existing records | UPDATE | CONFIRMED CORRECT |
 | 5 | Statement type that defines database structure (create/alter tables) | DDL | CONFIRMED CORRECT |
+
+## Gradebook cross-check (2026-12-15)
+
+The gradebook lists two graded quizzes: Unit 3 and Unit 6. Graded Quiz Unit 3 scored 86.67 / 100
+(13 / 15); see the conflict note on the 15-question attempt above. The 5-question Unit 1, 2, 3
+and 4 quizzes in this bank do not appear as graded items in the gradebook.

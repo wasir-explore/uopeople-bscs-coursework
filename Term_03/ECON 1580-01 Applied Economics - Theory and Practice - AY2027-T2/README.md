@@ -26,6 +26,25 @@ Within `Assignments/`, `Discussions/`, and `Exams/`, group files by unit as the 
 progresses (e.g., a `Unit N/` subfolder, or a `Unit N -` file-naming prefix) so all of a
 given unit's work is easy to find together.
 
+## Graded results (as of 2026-12-15)
+
+| Item | Score |
+|---|---|
+| Assignment Activity Unit 1 | 97 / 100 (7.28 / 7.5) |
+| Assignment Activity Unit 2 | 100 / 100 (7.5 / 7.5) |
+| Assignment Activity Unit 3 | 100 / 100 (7.5 / 7.5) |
+| Assignment Activity Unit 4 | 97.5 / 100 (7.31 / 7.5) |
+| Discussion Forum Units 1 and 3 | 100 / 100 each (5 / 5 each) |
+| Graded Quiz Unit 3 | 100 / 100 (5 / 5) |
+
+Total so far: 44.59 / 100. Items not yet graded: Assignment Units 5 to 8, Discussion Units 5
+and 7, Quiz Unit 6, Final Exam.
+
+Instructor feedback and the rules derived from it are in
+`.kiro/steering/econ1580-term3-instructor-feedback.md`.
+
+Full comments, weights and follow-up items: `Term_03/Gradebook - Term 3 - 2026-12-15.md`.
+
 ## Discussion deadlines
 
 Unless a specific unit's instructions say otherwise:

@@ -63,6 +63,9 @@ Term_01/
 | [ECON 1580-01 — Applied Economics: Theory and Practice](<Term_03/ECON 1580-01 Applied Economics - Theory and Practice - AY2027-T2>) | Divya Rana (divya.rana@uopeople.edu) |
 | [CS 2203-01 — Databases 1](<Term_03/CS 2203-01 Databases 1 - AY2027-T2>) | Joseph Ego (joseph.ego@uopeople.edu) |
 
+Current Term 3 grades, instructor comments and open follow-up items:
+[Gradebook - Term 3 - 2026-12-15](<Term_03/Gradebook - Term 3 - 2026-12-15.md>).
+
 ## Discussion deadlines
 
 Unless a specific unit's instructions say otherwise, both courses follow this pattern:

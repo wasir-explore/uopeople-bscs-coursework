@@ -42,7 +42,9 @@ directory.
 | Databases 1 | CS 2203-01 | Joseph Ego (joseph.ego@uopeople.edu) |
 
 Per-course graded feedback and rules for Term 3: `cs1102-term3-instructor-feedback.md`,
-`econ1580-term3-instructor-feedback.md`, `cs2203-term3-instructor-feedback.md`.
+`cs2204-term3-instructor-feedback.md`, `econ1580-term3-instructor-feedback.md`,
+`cs2203-term3-instructor-feedback.md`. The full gradebook snapshot (scores, weights, verbatim
+instructor comments, items to follow up) is in `Term_03/Gradebook - Term 3 - 2026-12-15.md`.
 
 ## Discussion Deadlines (applies to both courses unless a specific unit says otherwise)
 

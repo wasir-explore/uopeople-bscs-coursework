@@ -9,12 +9,19 @@ inclusion: always
 This file records graded feedback for CS 1102-01 and the rules that follow from it. Apply
 these rules in the first draft of every later discussion post, peer reply, and assignment.
 
-## Graded results
+## Graded results (gradebook of 2026-12-15)
 
 | Item | Score | Percent |
 |---|---|---|
 | Discussion Forum Unit 1 | 97.25 / 100 (4.86 / 5) | 97.25 % |
 | Assignment Activity Unit 2 | 97 / 100 (8.89 / 9.17) | 97 % |
+| Assignment Activity Unit 3 | 100 / 100 (9.17 / 9.17) | 100 % |
+| Assignment Activity Unit 4 | 100 / 100 (9.17 / 9.17) | 100 % |
+| Graded Quiz Unit 3 | 100 / 100 (5 / 5) | 100 % |
+
+Not graded yet (gradebook shows 0): Discussion Forum Units 4 and 7, Assignment Activity Units
+5, 6 and 8, Graded Quiz Unit 6, Final Exam. Total so far is about 37.09 / 100. The full
+comments and the weight of every item are in `Term_03/Gradebook - Term 3 - 2026-12-15.md`.
 
 ## Unit 1 Discussion Forum: feedback received
 
@@ -46,6 +53,20 @@ Note: this assignment accepted execution screenshots of program runs. The "no sc
 code or output" rule below applies to discussion posts; for assignments, follow the prompt
 and include every run the prompt or rubric implies.
 
+## Unit 3 and Unit 4 Assignment Activities: feedback received (both 100 / 100)
+
+- **Unit 3 (College Canteen Menu Tracker):** the instructor confirmed every requirement was
+  met (exception handling, array manipulation, linear search, bubble sort), the code was
+  correct, the outputs were accurate and all required screenshots were present.
+- **Unit 4 (Online Shopping Cart):** the instructor praised constructor validation, correct
+  implementation of the required methods, validation in the cart operations, clear
+  screenshots, accurate final calculations, and an explanation of object lifecycle and
+  garbage collection that was tied to the submitted program.
+
+Both full-score assignments gave visible evidence for every requirement in the prompt: code,
+a real run, or an explanation specific to the program. The only points lost across Units 2
+to 4 were for one missing screenshot in Unit 2.
+
 ## Rules for CS 1102-01 work going forward
 
 - **Cover every execution path in assignments.** Include a run for normal input AND each
@@ -53,6 +74,14 @@ and include every run the prompt or rubric implies.
   message the program prints. Check the prompt for a "demonstrate invalid input" requirement
   before submitting, and list the runs needed before drafting.
 
+- **Tie each concept explanation to the submitted program.** Name the class, method or
+  variable that demonstrates it (for example, which object becomes eligible for garbage
+  collection and why). The Unit 4 comment praised an explanation "correctly related to your
+  program".
+- **Validate in constructors and in every operation that changes state** (add, remove,
+  update), and show a run for each rejected input.
+- **Include every screenshot the prompt lists.** Units 3 and 4 scored 100 with all required
+  screenshots; Unit 2 lost points for one missing screenshot.
 - **Show, don't only tell.** Whenever a post explains a programming concept (validation,
   casting, loops, methods, exceptions, and so on), include a short Java snippet that
   demonstrates it. A prose explanation alone costs points even when it is correct.
