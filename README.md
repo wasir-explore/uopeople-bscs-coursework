@@ -54,7 +54,7 @@ Term_01/
 
 ## Term 3 Courses (AY2027-T2) — IN PROGRESS
 
-**Term 3 is underway; Unit 1 is currently running.**
+**Term 3 is underway; Unit 5 is currently running.**
 
 | Course | Instructor |
 |---|---|
@@ -62,6 +62,9 @@ Term_01/
 | [CS 2204-01 — Communications and Networking](<Term_03/CS 2204-01 Communications and Networking - AY2027-T2>) | Chinu Singla (Chinu.Singla@uopeople.edu) |
 | [ECON 1580-01 — Applied Economics: Theory and Practice](<Term_03/ECON 1580-01 Applied Economics - Theory and Practice - AY2027-T2>) | Divya Rana (divya.rana@uopeople.edu) |
 | [CS 2203-01 — Databases 1](<Term_03/CS 2203-01 Databases 1 - AY2027-T2>) | Joseph Ego (joseph.ego@uopeople.edu) |
+
+Current Term 3 grades, instructor comments and open follow-up items:
+[Gradebook - Term 3 - 2026-12-15](<Term_03/Gradebook - Term 3 - 2026-12-15.md>).
 
 ## Discussion deadlines
 

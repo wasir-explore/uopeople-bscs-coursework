@@ -619,3 +619,24 @@ ENGL 1102-01 Unit 3 literature-review assignment built on the five Unit 2 source
 - **Keep APA in-text citations and references tightly connected to the sources**, and run
   the usual Section 1 and Section 10 orphan check (every citation matches one reference and
   vice versa) before presenting the draft.
+
+## 16. Similarity (Turnitin) penalties: lessons from Term 3 grades
+**Scope: universal for written assignments in any course. Discussion posts have not drawn
+similarity penalties so far.**
+
+- **Real cost so far.** CS 2203 Unit 3 lost 5 points to a high Turnitin match (the
+  instructor said the writing was "too close to your sources", even with citations).
+  ECON 1580 Units 1 and 4 each drew a 39% plagiarism note and lost points (97 and 97.5).
+  The same-course units that drew no note scored 100.
+- **Citing a source does not lower the match.** Close the source and restate the idea in
+  your own structure and vocabulary. Quote only short, important passages, in quotation
+  marks.
+- **Check before presenting the draft.** Compare the draft against every source it cites
+  and against the student's earlier submissions for the same course. Report any run of 5 or
+  more matching words and rewrite it.
+- **Ask for the similarity report after each graded unit** and record which passages were
+  flagged in the course's `*-term3-instructor-feedback.md` file. The instructors' comments
+  give only the percentage, so the real cause is otherwise unknown.
+- **Do not game the detector.** Keep rewrites honest paraphrases. Do not add typos or odd
+  phrasing to lower a score (see Section 6).
+

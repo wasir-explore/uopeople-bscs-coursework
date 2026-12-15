@@ -4,7 +4,7 @@
 - **Instructor:** Joseph Ego (joseph.ego@uopeople.edu)
 - **Term:** Term 3, AY2027-T2
 - **Duration:** 9 units, 1 week per unit
-- **Current progress:** Unit 1
+- **Current progress:** Unit 5
 
 ## About this course
 
@@ -25,6 +25,23 @@ Work for this course is organized by content type:
 Within `Assignments/`, `Discussions/`, and `Exams/`, group files by unit as the term
 progresses (e.g., a `Unit N/` subfolder, or a `Unit N -` file-naming prefix) so all of a
 given unit's work is easy to find together.
+
+## Graded results (as of 2026-12-15)
+
+| Item | Score |
+|---|---|
+| Discussion Forum Units 1 and 3 | 100 / 100 each (5 / 5 each) |
+| Programming Assignment Unit 2 | 100 / 100 (8 / 8) |
+| Programming Assignment Unit 3 | 91 / 100 (7.28 / 8) |
+| Graded Quiz Unit 3 | 86.67 / 100 (4.33 / 5) |
+
+Total so far: 29.61 / 100. Items not yet graded: Discussion Units 4, 5, 6 and 8, Programming
+Assignment Units 4, 5 and 7, Quiz Unit 6, Final Exam.
+
+Instructor feedback and the rules derived from it are in
+`.kiro/steering/cs2203-term3-instructor-feedback.md`.
+
+Full comments, weights and follow-up items: `Term_03/Gradebook - Term 3 - 2026-12-15.md`.
 
 ## Discussion deadlines
 

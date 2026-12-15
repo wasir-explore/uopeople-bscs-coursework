@@ -79,3 +79,9 @@ Source: answers were reasoned from general sustainability/economics knowledge (n
 | 3 | Ability of an economic system to absorb disturbances and keep its function and structure | Economic Resilience | CONFIRMED CORRECT |
 | 4 | Significant advantage of adopting sustainability models in business | Enhanced brand reputation and customer loyalty | CONFIRMED CORRECT |
 | 5 | Main goal of ecological restoration | To help degraded ecosystems recover their health and function | CONFIRMED CORRECT |
+
+## Gradebook cross-check (2026-12-15)
+
+The gradebook lists two graded quizzes: Unit 3 and Unit 6. The Graded Quiz Unit 3 score is
+100 / 100 (5 / 5), which matches the Unit 3 quiz recorded above (5/5). The other quizzes in this bank (Units 1, 2 and 4 and the mixed quizzes) do not
+appear as graded items in the gradebook.
